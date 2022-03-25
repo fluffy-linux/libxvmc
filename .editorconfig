@@ -11,3 +11,7 @@ charset = utf-8
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+[{meson.build, meson_options.txt}]
+indent_size = 2
+indent_style = space
+
