@@ -28,7 +28,7 @@ deps = [
 conf = configuration_data()
 
 if cc.has_function('shmat')
-  conf.set('HAVE_SHAMT', true)
+  conf.set('HAVE_SHMAT', true)
 endif
 
 configure_file(
