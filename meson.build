@@ -44,7 +44,7 @@ install_headers(
 
 install_data(
   'XvMC_API.txt',
-  install_dir : get_option('datadir') / 'doc',
+  install_dir : get_option('datadir') / 'doc' / 'libXvMC',
 )
 
 pkg = import('pkgconfig')
