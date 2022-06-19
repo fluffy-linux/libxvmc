@@ -58,6 +58,7 @@ libXvMC = library(
   include_directories : inc,
   dependencies : deps,
   version : '1.0.0',
+  darwin_versions  : [ '2.0.0', '2.0.0' ],
   install : true,
 )
 
@@ -86,6 +87,7 @@ libXvMCW = library(
   ],
   dependencies : deps,
   version : '1.0.0',
+  darwin_versions  : [ '2.0.0', '2.0.0' ],
   install : true,
 )
 
