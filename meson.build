@@ -4,7 +4,7 @@
 project(
   'libXvMC',
   'c',
-  version : '1.0.13',
+  version : '1.0.14',
   meson_version : '>= 0.58',
   default_options : ['default_library=both'],
 )
