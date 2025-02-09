@@ -26,6 +26,7 @@ deps = [
 ]
 
 conf = configuration_data()
+conf.set('MALLOC_0_RETURNS_NULL', 1)
 
 if cc.has_function('shmat')
   conf.set('HAVE_SHMAT', true)
@@ -82,6 +83,7 @@ libXvMCW = library(
   'wrapper/XvMCWrapper.c',
   include_directories : inc,
   c_args : [
+    '-DHAVE_CONFIG_H',
     '-DXVMC_CONFIGDIR=@0@/X11'.format(get_option('sysconfdir')),
     '-DXVMC_SOVERSION=".1.0"',
     '-DXV_SOVERSION=".1.0"',
