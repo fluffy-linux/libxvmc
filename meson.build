@@ -78,13 +78,15 @@ ext_libXvMC = declare_dependency(
 
 meson.override_dependency('xvmc', ext_libXvMC)
 
+sysconfdir = join_paths(get_option('prefix'), get_option('sysconfdir'))
+
 libXvMCW = library(
   'XvMCW',
   'wrapper/XvMCWrapper.c',
   include_directories : inc,
   c_args : [
     '-DHAVE_CONFIG_H',
-    '-DXVMC_CONFIGDIR=@0@/X11'.format(get_option('sysconfdir')),
+    '-DXVMC_CONFIGDIR=@0@/X11'.format(sysconfdir),
     '-DXVMC_SOVERSION=".1.0"',
     '-DXV_SOVERSION=".1.0"',
   ],
