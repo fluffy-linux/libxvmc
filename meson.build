@@ -66,6 +66,7 @@ pkg.generate(
   libXvMC,
   filebase : 'xvmc',
   description : 'The XvMC Library',
+  requires : [ 'videoproto', 'xextproto' ],
   version : meson.project_version(),
 )
 
@@ -101,6 +102,7 @@ pkg.generate(
   name : 'XvMCWrapper',
   filebase : 'xvmc-wrapper',
   description : 'XvMC wrapper library',
+  requires : [ 'videoproto', 'xextproto' ],
   version : meson.project_version(),
 )
 
