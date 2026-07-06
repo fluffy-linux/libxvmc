@@ -28,7 +28,11 @@ deps = [
 conf = configuration_data()
 conf.set('MALLOC_0_RETURNS_NULL', 1)
 
-if cc.has_function('shmat')
+shm_prefix = '''
+#include <sys/types.h>
+#include <sys/shm.h>
+'''
+if cc.has_function('shmat', prefix: shm_prefix)
   conf.set('HAVE_SHMAT', true)
 endif
 
